@@ -1,5 +1,5 @@
 ﻿using AdventOfCode;
-using AdventOfCode.Day1DustyShed;
+using AdventOfCode.Day3FoggyForest;
 
 var solution = Create<Solution>();
 
@@ -12,7 +12,7 @@ Console.WriteLine($"Part 2: {part2}");
 return;
 
 
-static TSolution Create<TSolution>() where TSolution : IFromDayNumber<TSolution>, ISolution
+static ISolution Create<TSolution>() where TSolution : IFromDayNumber<TSolution>, ISolution
 {
     return TSolution.Create(TSolution.Day);
 }

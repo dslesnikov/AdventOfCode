@@ -14,3 +14,15 @@ public interface IFromLines<TItem, out TSolution> : IFromDayNumber<TSolution>
         return TSolution.Create(items);
     }
 }
+
+public interface IFromText<out TSolution> : IFromDayNumber<TSolution>
+    where TSolution : ISolution, IFromText<TSolution>
+{
+    static abstract TSolution Create(string input);
+
+    static TSolution IFromDayNumber<TSolution>.Create(int dayNumber)
+    {
+        var text = File.ReadAllText($"input/{dayNumber:00}.txt");
+        return TSolution.Create(text);
+    }
+}
