@@ -1,11 +1,5 @@
 ﻿namespace AdventOfCode.Day3FoggyForest;
 
-public enum Position
-{
-    Ground,
-    Tree
-}
-
 public class Solution : ISolution, IFromLines<IReadOnlyList<Position>, Solution>
 {
     public static int Day => 3;

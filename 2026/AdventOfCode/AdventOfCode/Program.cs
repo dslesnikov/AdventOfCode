@@ -1,5 +1,5 @@
 ﻿using AdventOfCode;
-using AdventOfCode.Day3FoggyForest;
+using AdventOfCode.Day7LavaFlows;
 
 var solution = Create<Solution>();
 

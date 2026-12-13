@@ -1,16 +1,4 @@
-﻿using System.Runtime.CompilerServices;
-
-namespace AdventOfCode.Day2FulminatingFarmland;
-
-public enum Colors
-{
-    Red,
-    Orange,
-    Yellow,
-    Green,
-    Blue,
-    Violet
-}
+﻿namespace AdventOfCode.Day2FulminatingFarmland;
 
 public class Solution : ISolution, IFromText<Solution>
 {
