@@ -1,5 +1,5 @@
 ﻿using AdventOfCode;
-using AdventOfCode.Day7LavaFlows;
+using AdventOfCode.Day8WordPass;
 
 var solution = Create<Solution>();
 
